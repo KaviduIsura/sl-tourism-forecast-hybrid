@@ -1,8 +1,7 @@
 # Forecasting Sri Lankan Tourist Arrivals via Hybrid LSTM–ML Ensemble Architectures Under Exogenous Shock Conditions
 
-**Author:** S M K I Wijethunga (`KIC-BSCCSAI-251P-034`)  
-**Programme:** BSc (Hons) in Computer Science with Artificial Intelligence — National Institute of Business Management (NIBM), Kandy Innovation Centre  
-**Supervisor:** Prof. Yapa  
+**Author:** Kavidu Isura  
+**Domain:** Time-Series Econometrics, Deep Sequence Modeling & Explainable AI (XAI)  
 
 An end-to-end research and decision-support system for forecasting monthly international tourist arrivals to Sri Lanka (`2015–2025`) under compound exogenous shocks (the **2019 Easter Sunday Attacks**, the **2020–2021 COVID-19 Pandemic**, and the **2022 Economic & Sovereign Debt Crisis**). The system combines a **Deep LSTM** sequence model with an **Extra Trees** meta-learner, explains predictions with **TreeSHAP**, validates superiority via **Diebold-Mariano** hypothesis tests, and deploys inference through a **FastAPI** backend and **React + Vite** dashboard.
 
